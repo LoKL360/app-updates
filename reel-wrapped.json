@@ -1,6 +1,14 @@
 {
-  "versionCode": 2,
-  "versionName": "2.6",
-  "apkUrl": "https://github.com/LoKL360/reel-wrapped/releases/download/v2.6/reel-wrapped.apk",
-  "message": "Please update to the new version of Reel Wrapped."
+  "versionCode": 3,
+  "versionName": "2.7",
+  "apkUrl": "https://github.com/LoKL360/reel-wrapped/releases/download/v2.7/reel-wrapped.apk",
+  "siteUrl": "https://prashanth-karanam.github.io/instaone-web/",
+  "message": "InstaOne v2.7 is ready. It fixes ZIP import for HTML exports, adds fastest reel reaction, top emoji and busiest reel hour, and smooths animations.",
+  "notes": [
+    "ZIP import fix for newer HTML exports and large files.",
+    "New highlights: fastest reel reaction, busiest reel hour and day, top emoji.",
+    "Animated reel counts and smoother leaderboard changes.",
+    "Login stays in the app only. The static site reads export ZIPs with no login.",
+    "Discord community button and Check for updates inside the app."
+  ]
 }
